@@ -1,0 +1,14 @@
+node_modules/
+private
+.wrangler/
+auth.js
+wrangler.jsonc
+.env*
+.dev.vars*
+public/app.js
+public/*.woff2
+public/*-license.txt
+*.log
+*.lnk
+*.tmp
+

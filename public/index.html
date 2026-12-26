@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="referrer" content="no-referrer" /><title>Ruang Catatan</title
+  ><link rel="stylesheet" href="/style.css" />
+  <dialog id="gate">
+    <form>
+      <i class="logo" data-i="graph"></i>
+      <h1>Ruang Catatan</h1>
+      <p>Buka ruang kerja pribadimu dengan kunci dari pintasan desktop.</p>
+      <input
+        id="key"
+        type="password"
+        required
+        autocomplete="current-password"
+        placeholder="Kunci pribadi"
+      />
+      <p id="error"></p>
+      <button class="primary">Buka catatan</button>
+    </form>
+  </dialog>
+  <main class="collection closed" hidden style="display: none">
+    <aside>
+      <div class="brand">
+        <i class="logo" data-i="graph"></i>
+        <div>Ruang Catatan<small>WORKSPACE PRIBADI</small></div>
+      </div>
+      <button id="all"><i data-i="stack"></i>Semua catatan</button>
+      <label>Vault</label>
+      <div id="filters"></div>
+      <label>Baru diperbarui</label>
+      <div id="list"></div>
+      <footer>
+        <i data-i="cloud-check"></i>
+        <div>Salinan privat<small id="status"></small></div>
+        <button title="Kunci" id="lock"><i data-i="lock-simple"></i></button>
+      </footer>
+    </aside>
+    <section>
+      <header>
+        <button id="collapse" title="Buka atau tutup sidebar">
+          <i data-i="sidebar"></i></button
+        ><i data-i="folder"></i>Pribadi <span>/</span
+        ><strong id="crumb">Koleksi</strong
+        ><button id="theme"><i data-i="sun"></i>Terang</button>
+      </header>
+      <nav class="tabs">
+        <button id="library" class="on"><i data-i="books"></i>Koleksi</button
+        ><button id="graph">
+          <i data-i="tree-structure"></i>Peta pengetahuan</button
+        ><button id="inspect" title="Detail catatan">
+          <i data-i="sidebar-simple"></i>
+        </button>
+      </nav>
+      <div class="workspace">
+        <div class="overview">
+          <h1 id="heading">Semua catatan</h1>
+          <div id="stats"></div>
+        </div>
+        <div class="controls">
+          <div class="search">
+            <i data-i="magnifying-glass"></i
+            ><input id="search" placeholder="Cari judul atau isi…" />
+          </div>
+          <span id="count"></span>
+          <div id="tools">
+            <select id="order" aria-label="Urutan">
+              <option value="new">Terbaru</option>
+              <option value="abc">Judul A–Z</option>
+              <option value="links">Paling terhubung</option></select
+            ><button id="grid" class="on" title="Grid">
+              <i data-i="squares-four"></i></button
+            ><button id="rows" title="Daftar"><i data-i="list"></i></button>
+          </div>
+          <button id="sort"><i data-i="squares-four"></i>Atur ulang</button
+          ><button id="fit"><i data-i="arrows-out"></i>Muat semua</button>
+        </div>
+        <div id="map"><div id="board"></div></div>
+        <div id="zoom">
+          <button id="plus" title="Perbesar">+</button
+          ><button id="percent" title="Skala asli">100%</button
+          ><button id="minus" title="Perkecil">−</button>
+        </div>
+        <div id="mini"></div>
+      </div>
+    </section>
+    <article></article>
+  </main>
+  <script src="/app.js"></script>
+</html>
